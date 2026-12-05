@@ -22,3 +22,5 @@ gen_docx.py
 gen_full_paper.py
 gen_full_paper.py.bak
 gen_full_paper.py.bak2
+crosr-main/
+ConOSR-main/
